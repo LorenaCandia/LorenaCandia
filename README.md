@@ -2,7 +2,7 @@
 Trabajo en la intersección entre **derecho, derechos humanos y tecnología**. Mi enfoque combina investigación de casos, el análisis normativo y **litigio estratégico**, **análisis normativo y propuestas de leyes** para cerrar las lagunas que en el mundo digital aún hay abiertas. Trabajo articulando evidencia técnica con argumentación jurídica , y traduzco análisis legales en insumos que otros perfiles puedan usar  para evaluar impacto.
 
 ## Sobre mí
-Soy especialista en **glitigio estratégico**, con experiencia en:
+Soy especialista en **litigio estratégico**, con experiencia en:
 - Investigación de casos, mapeo de potenciales litigios, diseño de marcos de gobernanza para litigio.
 - Identificación de lagunas en el derecho digital y elaboración de propuestas normativas.
 - Evaluación legal de normas y políticas para que otros perfiles profesionales puedan analizar su impacto.
